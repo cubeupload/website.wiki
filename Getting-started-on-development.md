@@ -15,5 +15,8 @@ In addition, you'll also need...
 * PHP dependency manager.
 
 ### Node
-* Used to provide Gulp which Laravel Elixir 
-* 
+* Used to provide Gulp which is for Laravel Elixir, below.
+
+### Laravel Elixir
+* This ties gulp and Laravel together, allowing gulp assets to be referenced in Laravel's blade templates.
+
