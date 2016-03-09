@@ -20,3 +20,21 @@ In addition, you'll also need...
 ### Laravel Elixir
 * This ties gulp and Laravel together, allowing gulp assets to be referenced in Laravel's blade templates.
 
+
+# Get some code
+
+We split the service into three repositories:
+
+* *Website* _The cubeupload.com frontend. All the looks and none of the brains._
+* *Logic* _The "business logic". This repo contains classes used by both web and image server._
+* *Image Server* _The [iu].cubeupload.com image server. Logs stats and caches popular images._
+
+These can be found at:
+
+cubeupload/website
+cubeupload/logic
+cubeupload/image-server
+
+Both `website` and `image-server` use classes from `logic`. The `logic` repo can be found in the composer.json file for the other repos.
+
+Run `composer update` to pull in all the necessary requirements.
