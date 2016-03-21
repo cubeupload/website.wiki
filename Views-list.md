@@ -1,11 +1,8 @@
 ## This is a list of views used on the site.
-### Common Views
-These are "bits" which are implemented in several places, such as an image tile in the admin CP.
-
-* ?
 
 ## Frontend
 ### Misc Pages
+* Upload page
 * About
 * Contact
 * FAQ
@@ -19,15 +16,28 @@ These are "bits" which are implemented in several places, such as an image tile 
 
 ### Images & Albums
 * My Images
-** Image list
-*** Image bit
-*** Image controls
+    * Image listing
+    * Image properties (dialogue or page)
 * My Albums
-** Album list
-*** Album bit
-*** Album controls
+    * Album listing
+    * Album properties (dialogue or page)
 
-
-
-### Backend
-
+## Backend
+* Dashboard
+* Search
+* Messages
+* Notices
+    * Add
+    * Edit
+    * List
+* Statistics
+* Subscriptions
+    * Add
+    * Edit
+    * List
+* Users
+    * Edit
+    * List
+* Tools
+    * List
+    * Execute
